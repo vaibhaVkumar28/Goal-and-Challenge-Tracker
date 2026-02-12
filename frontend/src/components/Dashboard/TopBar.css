@@ -1,0 +1,62 @@
+.topbar {
+  display: flex; /* Use flexbox for overall layout */
+  flex-direction: column; /* Stack progress and stats vertically */
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  align-items: center; /* Center horizontally */
+}
+.progress {
+  background: #22223a;
+  padding: 1.25rem;
+  border-radius: 12px;
+  width: 100%; /* Take full width of its container */
+  max-width: 800px; /* Align with stats section width */
+  text-align: center; /* Center the Daily Progress text */
+}
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+.progress-bar {
+  background: #181829;
+  height: 12px;
+  border-radius: 999px;
+  overflow: hidden;
+  width: 100%; /* Make progress bar fill its container */
+}
+.progress-fill {
+  background: linear-gradient(90deg, #a020f0, #7c16c0);
+  height: 100%;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  width: 100%; /* Take full width of its container */
+  max-width: 800px; /* Limit the maximum width of the stats section */
+}
+.stat-card {
+  background: #22223a;
+  border-radius: 12px;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.stat-value {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+.stat-label {
+  color: #bdbdfc;
+  margin-top: 0.25rem;
+}
+@media (max-width: 900px) {
+  .topbar { flex-direction: column; align-items: center; }
+  .stats { grid-template-columns: repeat(2, 1fr); }
+}

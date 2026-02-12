@@ -1,0 +1,42 @@
+.challenge-list {
+  background: #22223a;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+}
+.challenge-list .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.challenge-list h3 { margin: 0; }
+.challenge-list ul { list-style: none; padding: 0; margin: 0; }
+.challenge-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #2f2f52;
+}
+.challenge-item:last-child { border-bottom: none; }
+.meta .title { color: #fff; font-weight: 600; }
+.meta .desc { color: #bdbdfc; font-size: 0.95rem; }
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+.upload-btn,
+.complete-btn,
+.new-challenge-btn {
+  background: #28284a;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 0.9rem;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.upload-btn:hover,
+.complete-btn:hover,
+.new-challenge-btn:hover { background: #a020f0; }
+.proof-link { color: #a020f0; text-decoration: none; }

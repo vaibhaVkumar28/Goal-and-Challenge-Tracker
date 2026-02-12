@@ -1,0 +1,129 @@
+.sidebar {
+  background: #22223a;
+  color: #fff;
+  width: 280px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 2rem 1rem 1rem 1.5rem;
+  box-shadow: 2px 0 16px rgba(0,0,0,0.1);
+  overflow-y: auto; /* Make sidebar scrollable */
+  position: sticky; /* Keep sidebar in place on scroll */
+  top: 0; /* Align to the top of the viewport */
+}
+.profile-section {
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+.avatar-circle {
+  width: 64px;
+  height: 64px;
+  background: #a020f0;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-right: 1rem;
+}
+.profile-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  flex-grow: 1;
+}
+.profile-name {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+.profile-level, .profile-xp, .profile-streak {
+  font-size: 0.95rem;
+  color: #bdbdfc;
+}
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  width: 100%;
+}
+.sidebar-nav button {
+  background: #28284a;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+.sidebar-nav button:hover {
+  background: #a020f0;
+}
+.daily-goals-section {
+  width: 100%;
+  padding-top: 1.5rem;
+  border-top: 1px solid #2f2f52;
+  margin-top: 1.5rem;
+}
+.daily-goals-section h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+.add-goal-input-group {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.daily-goals-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.daily-goals-section li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.05rem;
+  font-size: 1rem;
+  color: #fff;
+  justify-content: space-between; /* Distribute items */
+}
+.daily-goals-section li.completed {
+  text-decoration: line-through;
+  color: #bdbdfc;
+}
+.daily-goals-section input[type='checkbox'] {
+  accent-color: #a020f0;
+  cursor: pointer;
+}
+.daily-goals-section .header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.daily-goals-section .header h3 { margin: 0; }
+.delete-goal-btn {
+  background: none;
+  border: none;
+  color: #bdbdfc;
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  transition: color 0.2s;
+}
+.delete-goal-btn:hover {
+  color: #fff;
+  background: #ff4d4d; /* Red background on hover */
+}
